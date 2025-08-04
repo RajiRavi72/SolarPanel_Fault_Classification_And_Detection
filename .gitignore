@@ -1,0 +1,67 @@
+# 👉 Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ❌ Don't ignore your actual Python code
+!*.py
+
+# 👉 Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# 👉 Streamlit cache
+.streamlit/
+
+# 👉 Model weights / checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# YOLOv8 runs
+runs/
+
+# Roboflow temp files
+roboflow_config.json
+roboflow_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# 👉 Large image logs / test images
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.tif
+*.tiff
+
+# Optional: Ignore data (only if you don’t want to version datasets)
+data/
+datasets/
+annotations/
+models/
+test/
+train/
+valid/
+
+
+# Logs
+*.log
+logs/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+*.env
+.env*
+
+# VS Code config
+.vscode/
+
+# PyCharm config
+.idea/
